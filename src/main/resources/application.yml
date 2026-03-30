@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: reconciliation-api
+  datasource:
+    url: jdbc:sqlserver://${SQLSERVER_HOST:localhost}:${SQLSERVER_PORT:1433};databaseName=${SQLSERVER_DATABASE:reconciliation};encrypt=${SQLSERVER_ENCRYPT:false};trustServerCertificate=${SQLSERVER_TRUST_CERT:true}
+    username: ${SQLSERVER_USER:sa}
+    password: ${SQLSERVER_PASSWORD:Your_password123}
+    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+
+server:
+  port: 8080
